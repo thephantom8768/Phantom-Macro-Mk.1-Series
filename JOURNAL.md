@@ -11,6 +11,9 @@
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
 | Week 1 | Tier 2 | 20.1h | 6 |
+| Week 2 | Tier 1 | ----- | - |
+| Week 3 | Tier 1 | ----- | - |
+| week 4 | Tier 1 | ----- | - |
 
 ## Contents
 
