@@ -10,7 +10,10 @@ Chain modules side-by-side to expand your desktop workflow—from a compact macr
 
 - **Hardware:** Series still in-dev
 - **Case/Enclosure:** Currently only available for Pad. (Half-life week 2, its inside 3D case file)
-- **Firmware:** Pad is almost complete but I need to built it to measure the adc. Others are still in-dev
+- **Firmware:**
+  - Pad is almost done, just need to get the analog read value and calibrate it when i built it.
+  - MIDI almost done, need adc value also and maybe adjust the slider potentiometer.
+  - Prism 60% there ig, it'll need to make another script to get windows notification for discord msg and send them as package to the lcd, resistive touch polling and also maybe i'll add sd card support.
 - **Interconnect:** Custom edge-mount 8 pin pogo interface.
 
 ---
@@ -44,6 +47,8 @@ Chain modules side-by-side to expand your desktop workflow—from a compact macr
   <summary><b>🔢 Phantom-Macro-Mk.1 Pad (click here)</b></summary>
   
   ### Macro Mk.1 Pad
+  
+  What can i say? Rapid fire macropad will HE keys so i can spam windows calculator :>. Joking aside, it'll be great for games that only requires a few keys and mouse to play.
   
   #### Schematic
 
@@ -118,6 +123,8 @@ Chain modules side-by-side to expand your desktop workflow—from a compact macr
   <summary><b>🎹 Phantom-Macro-Mk.1 MIDI (click here)</b></summary>
   
   ### Macro Mk.1 MIDI
+
+  Start making some noises! Someone donate me FL studio pls... The encoders controls brightness, decay time and also volume. The encoder switches control mute, play/pause and stop. Also capacitive piano keys that i need to calibrate first. 
   
   #### Schematic
 
@@ -154,6 +161,8 @@ Chain modules side-by-side to expand your desktop workflow—from a compact macr
   <summary><b>📱 Phantom-Macro-Mk.1-Prism (click here)</b></summary>
 
   ### Macro Mk.1 Prism
+
+  A macropad-ish companion that will show notifications (mainly discord for now) so that i can focus on smtg else on my half dead laptop screen. It'll show recent discord notifications and disappear after 15seconds (duration changeable, font too). Resistive touch support will be added later once i figure out how to do it and also i'll need to make a companion script first.
 
   #### Schematic
 
