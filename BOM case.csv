@@ -1,7 +1,7 @@
-| Item | Qty | Price | Source |
-| ---- | --- | ----- | ------ |
-| Pad - Top plate | 1 | 0.87 | jlc3dp.com |
-| Pad - Body case | 1 | 2.61 | jlc3dp.com |
-|  |  |  |  |
-| Shipping | | 3.12 | |
-| Total cost |  | 6.60 | |
+Item,Qty,Price,Source
+,,,
+Pad - Top plate,1,0.87,jlc3dp.com
+Pad - Body case,1,2.61,jlc3dp.com
+,,,
+Shipping,,3.12,
+Total cost,,6.60,
