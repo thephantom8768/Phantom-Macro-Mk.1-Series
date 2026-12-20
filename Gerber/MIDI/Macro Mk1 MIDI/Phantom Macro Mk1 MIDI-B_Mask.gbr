@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
-%TF.CreationDate,2026-11-10T10:36:55+08:00*%
+%TF.CreationDate,2026-12-20T23:26:58+08:00*%
 %TF.ProjectId,Phantom Macro Mk1 MIDI,5068616e-746f-46d2-904d-6163726f204d,rev?*%
 %TF.SameCoordinates,PX223998cPY1f5d2cc*%
 %TF.FileFunction,Soldermask,Bot*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.3) date 2026-11-10 10:36:55*
+G04 Created by KiCad (PCBNEW 10.0.3) date 2026-12-20 23:26:58*
 %MOMM*%
 %LPD*%
 G01*
@@ -175,9 +175,6 @@ X32825000Y-108800000D03*
 X32825000Y-43600000D03*
 %TD*%
 D10*
-%TO.C,J3*%
-X126380000Y-7390000D03*
-%TD*%
 %TO.C,J8*%
 X130750000Y-13140000D03*
 %TD*%
@@ -196,19 +193,9 @@ D11*
 %TO.C,REF\u002A\u002A*%
 X19000000Y-33000000D03*
 %TD*%
-D10*
-%TO.C,J6*%
-X122830000Y-6910000D03*
-%TD*%
-D11*
 %TO.C,REF\u002A\u002A*%
 X4762500Y-114300000D03*
 %TD*%
-D10*
-%TO.C,J7*%
-X99670000Y-12730000D03*
-%TD*%
-D11*
 %TO.C,REF\u002A\u002A*%
 X188000000Y-81000000D03*
 %TD*%
